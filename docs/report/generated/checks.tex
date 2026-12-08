@@ -1,0 +1,11 @@
+\texttt{join\_many\_to\_one\_no\_loss} & stop & \textcolor{deepteal}{pass} & 50520 rows before, 50520 after, 0 unmatched \\
+\texttt{city\_selection\_20\_distinct\_no\_pplx} & stop & \textcolor{deepteal}{pass} & 20 cities, 20 distinct ids, 0 PPLX, 0 named Ra's Bayrut \\
+\texttt{city\_rule\_population\_and\_coordinates} & stop & \textcolor{deepteal}{pass} & 0 selected cities break the population/coordinate rule \\
+\texttt{fact\_unique\_city\_date} & stop & \textcolor{deepteal}{pass} & 0 duplicated keys \\
+\texttt{fact\_required\_not\_null} & stop & \textcolor{deepteal}{pass} & 0 rows with nulls \\
+\texttt{fact\_foreign\_keys} & stop & \textcolor{deepteal}{pass} & 0 orphan rows \\
+\texttt{fact\_value\_ranges} & stop & \textcolor{deepteal}{pass} & 0 rows out of range \\
+\texttt{dim\_date\_covers\_interval} & stop & \textcolor{deepteal}{pass} & 2526 days 2020-01-01..2026-11-30 \\
+\texttt{coverage\_every\_city\_every\_day} & stop & \textcolor{deepteal}{pass} & all cities complete \\
+\texttt{quarantine\_share\_below\_1pct} & warn & \textcolor{deepteal}{pass} & 0.000\% of weather rows quarantined \\
+\texttt{grid\_identical\_series} & warn & \textcolor{sun!80!black}{\textbf{warning}} & 2 pairs share >= 99\% of daily values: Tyre/Qana, Sidon/Ghazieh \\

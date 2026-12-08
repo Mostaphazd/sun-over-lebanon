@@ -1,0 +1,12 @@
+name,severity,passed,detail
+join_many_to_one_no_loss,stop,True,"50520 rows before, 50520 after, 0 unmatched"
+city_selection_20_distinct_no_pplx,stop,True,"20 cities, 20 distinct ids, 0 PPLX, 0 named Ra's Bayrut"
+city_rule_population_and_coordinates,stop,True,0 selected cities break the population/coordinate rule
+fact_unique_city_date,stop,True,0 duplicated keys
+fact_required_not_null,stop,True,0 rows with nulls
+fact_foreign_keys,stop,True,0 orphan rows
+fact_value_ranges,stop,True,0 rows out of range
+dim_date_covers_interval,stop,True,2526 days 2020-01-01..2026-11-30
+coverage_every_city_every_day,stop,True,all cities complete
+quarantine_share_below_1pct,warn,True,0.000% of weather rows quarantined
+grid_identical_series,warn,False,"2 pairs share >= 99% of daily values: Tyre/Qana, Sidon/Ghazieh"

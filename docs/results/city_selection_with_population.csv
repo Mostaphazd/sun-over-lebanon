@@ -1,0 +1,43 @@
+selection_rank,selected,geonameid,name,asciiname,feature_class,feature_code,population,latitude,longitude,admin1_code,modification_date,exclusion_reason
+1.0,True,276781,Beirut,Beirut,P,PPLC,1916100,33.89332,35.50157,04,2026-04-04,
+2.0,True,266826,Tripoli,Tripoli,P,PPLA,229398,34.43352,35.84415,09,2026-04-14,
+3.0,True,268064,Sidon,Sidon,P,PPLA,163554,33.55751,35.37148,06,2026-04-14,
+4.0,True,267008,Tyre,Tyre,P,PPLA2,135204,33.27333,35.19389,06,2024-09-24,
+5.0,True,280425,Aley,Aley,P,PPLA2,130000,33.80528,35.6,05,2024-09-24,
+6.0,True,278913,Nabatîyé et Tahta,Nabatiye et Tahta,P,PPLA,120000,33.37889,35.48389,07,2026-04-14,
+7.0,True,274874,Habboûch,Habbouch,P,PPL,98433,33.40753,35.48177,07,2026-06-17,
+8.0,True,273140,Jounieh,Jounieh,P,PPLA2,96315,33.98083,35.61778,05,2026-04-04,
+9.0,True,266045,Zahlé,Zahle,P,PPLA,78145,33.84675,35.90203,08,2026-04-14,
+10.0,True,273675,Aarsâl,Aarsal,P,PPL,50000,34.17944,36.42083,11,2026-04-09,
+11.0,True,280155,Ghazieh,Ghazieh,P,PPL,50000,33.5175,35.36889,06,2024-10-02,
+12.0,True,277130,Baalbek,Baalbek,P,PPLA,30916,34.00583,36.21806,11,2026-04-14,
+13.0,True,267305,Chmistâr,Chmistar,P,PPL,30000,33.96472,36.0175,11,2026-04-09,
+14.0,True,278832,En Nâqoûra,En Naqoura,P,PPL,24910,33.11806,35.13972,06,2020-06-10,
+15.0,True,279997,El Hermel,El Hermel,P,PPLA2,22250,34.39417,36.38472,11,2026-01-16,
+16.0,True,273203,Byblos,Byblos,P,PPLA2,20784,34.12111,35.64806,05,2024-09-24,
+17.0,True,276359,Bsharri,Bsharri,P,PPLA2,20000,34.25083,36.01056,09,2024-09-27,
+18.0,True,278040,Sarafand,Sarafand,P,PPL,10965,33.44948,35.29948,06,2024-04-21,
+19.0,True,280328,Batroûn,Batroun,P,PPLA2,10852,34.25528,35.65806,09,2020-06-10,
+20.0,True,269355,Qâna,Qana,P,PPL,10000,33.20899,35.29932,06,2026-08-30,
+21.0,False,280602,Aajaltoûn,Aajaltoun,P,PPL,10000,33.96528,35.68278,05,2024-04-20,"eligible, ranked below 20"
+22.0,False,277226,Baabda,Baabda,P,PPLA,9000,33.8341,35.54373,05,2026-09-11,"eligible, ranked below 20"
+23.0,False,274499,Hrajel,Hrajel,P,PPL,8000,34.01722,35.79244,05,2020-02-09,"eligible, ranked below 20"
+24.0,False,276294,Boudaï,Boudai,P,PPL,8000,34.06111,36.06111,11,2026-04-09,"eligible, ranked below 20"
+25.0,False,277367,Aaïtanît,Aaitanit,P,PPL,6800,33.56139,35.67028,08,2024-04-20,"eligible, ranked below 20"
+26.0,False,267553,Chaat,Chaat,P,PPL,6322,34.14222,36.23111,11,2026-04-09,"eligible, ranked below 20"
+27.0,False,275666,Deïr el Ahmar,Deir el Ahmar,P,PPL,5947,34.12528,36.13111,11,2026-04-09,"eligible, ranked below 20"
+28.0,False,272849,Kfar Kila,Kfar Kila,P,PPL,5878,33.27734,35.55197,07,2026-04-17,"eligible, ranked below 20"
+29.0,False,276632,Bhamdoûn el Mhatta,Bhamdoun el Mhatta,P,PPL,5000,33.80861,35.65972,05,2009-10-20,"eligible, ranked below 20"
+30.0,False,7869857,Tebnine,Tebnine,P,PPL,5000,33.19399,35.40967,07,2024-04-28,"eligible, ranked below 20"
+31.0,False,267099,Srîfa,Srifa,P,PPL,4750,33.28095,35.39599,06,2026-08-11,"eligible, ranked below 20"
+32.0,False,274723,Halba,Halba,P,PPLA,4500,34.54278,36.07972,10,2026-04-14,"eligible, ranked below 20"
+33.0,False,276380,Brîtel,Britel,P,PPL,4224,33.93417,36.14944,11,2026-04-09,"eligible, ranked below 20"
+34.0,False,277534,Aïnâta,Ainata,P,PPL,3000,34.18694,36.08111,11,2026-04-09,"eligible, ranked below 20"
+35.0,False,278925,Aanjar,Aanjar,P,PPL,2400,33.72778,35.93111,08,2026-04-04,"eligible, ranked below 20"
+36.0,False,277467,Ain Ebel,Ain Ebel,P,PPL,2000,33.11023,35.40251,07,2008-10-02,"eligible, ranked below 20"
+37.0,False,276633,Bhamdoun,Bhamdoun,P,PPL,1500,33.795,35.65111,05,2009-10-20,"eligible, ranked below 20"
+38.0,False,279633,Aalma ech Chaab,Aalma ech Chaab,P,PPL,1080,33.10454,35.18195,06,2026-01-19,"eligible, ranked below 20"
+39.0,False,272816,Kfar Shouba,Kfar Shouba,P,PPL,1000,33.32766,35.69259,07,2026-03-08,"eligible, ranked below 20"
+40.0,False,275368,Fadous,Fadous,P,PPL,750,34.22833,35.65584,09,2024-07-14,"eligible, ranked below 20"
+41.0,False,267478,Cheïkhlar,Cheikhlar,P,PPL,500,34.62111,36.27306,10,2020-06-10,"eligible, ranked below 20"
+,False,268743,Ra’s Bayrūt,Ra's Bayrut,P,PPLX,1251739,33.9,35.48333,04,2026-09-14,feature code PPLX (section of a city)

@@ -1,0 +1,5 @@
+season,valid_days,shortfall_days,mean_output_kwh,total_deficit_kwh,total_surplus_kwh,shortfall_pct,demand_kwh
+DJF winter,10840,9380,11.3654,42570.9896,3171.6354,86.5314,15.0000
+JJA summer,11040,0,29.1326,0.0000,156023.4375,0.0000,15.0000
+MAM spring,11040,1117,22.9970,3660.2917,91947.2083,10.1178,15.0000
+SON autumn,10920,3673,17.4900,10796.8229,37987.6458,33.6355,15.0000

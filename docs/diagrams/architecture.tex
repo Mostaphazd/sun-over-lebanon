@@ -1,0 +1,40 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+\definecolor{deepteal}{HTML}{0B5563}\definecolor{sun}{HTML}{E8A317}
+\definecolor{sunlight}{HTML}{FDF3DC}\definecolor{mist}{HTML}{EAF2F4}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily\scriptsize, node distance=4mm and 6mm,
+  box/.style={draw=deepteal,fill=mist,rounded corners=2pt,align=center,minimum height=10mm,text width=24mm,line width=.5pt},
+  src/.style={box,fill=sunlight,draw=sun},
+  lay/.style={draw=deepteal!40,dashed,rounded corners=4pt,inner sep=5pt},
+  lab/.style={font=\sffamily\bfseries\scriptsize,text=deepteal},
+  arr/.style={-{Stealth[length=2mm]},draw=deepteal,line width=.6pt}]
+\node[src] (om) {Open-Meteo API\\ \tiny archive, daily, JSON};
+\node[src,below=of om] (gn) {GeoNames LB.zip\\ \tiny file, tab-separated};
+\node[box,right=10mm of om] (ew) {extract/openmeteo.py\\ \tiny retries, 12 s pause};
+\node[box,right=10mm of gn] (eg) {extract/geonames.py\\ \tiny download, verify zip};
+\node[box,right=of ew,yshift=-7mm,text width=26mm,minimum height=24mm] (raw) {\textbf{data/raw/}\\\textless snapshot\textgreater/\\[2pt] \tiny LB.zip, city\_*.json\\ manifest.json (URL, params,\\ time, SHA-256, records)\\ written once, never changed};
+\node[box,right=of raw,yshift=7mm] (sw) {stg\_openmeteo\\ \tiny cast, units, dedupe};
+\node[box,right=of raw,yshift=-7mm] (sg) {stg\_geonames\\ \tiny cast, 0$\to$null, dedupe};
+\node[box,below=of sg] (sel) {select 20 cities\\ \tiny class P, not PPLX, pop $>0$};
+\node[box,right=of sw] (q) {data tests\\ \tiny + quarantine table};
+\node[box,right=of sg] (j) {join on GeoNames id\\ \tiny many-to-one, counted};
+\node[box,right=of q,yshift=-7mm,minimum height=24mm] (wh) {\textbf{DuckDB}\\ star schema\\[2pt]\tiny fact\_solar\_day\\ dim\_city, dim\_date\\ built in a new file,\\ published only if\\ every stop-test passes};
+\node[src,right=of wh] (dash) {Dash dashboard\\ \tiny demand chosen\\ by the user};
+\draw[arr] (om)--(ew); \draw[arr] (gn)--(eg);
+\draw[arr] (ew)--(raw); \draw[arr] (eg)--(raw);
+\draw[arr] (raw)--(sw); \draw[arr] (raw)--(sg); \draw[arr] (sg)--(sel);
+\draw[arr] (sw)--(q); \draw[arr] (q)--(j); \draw[arr] (sel)-|(j);
+\draw[arr] (j)--(wh); \draw[arr] (wh)--(dash);
+\draw[arr,dashed] (sel.west) -| node[pos=.3,below,font=\tiny\sffamily]{20 cities to request} ([xshift=3mm,yshift=-3mm]ew.east) -- ([yshift=-3mm]ew.east);
+\begin{scope}[on background layer]
+\node[lay,fit=(om)(gn)] (L1) {}; \node[lab,above=0pt of L1]{Sources};
+\node[lay,fit=(ew)(eg)(raw)] (L2) {}; \node[lab,above=0pt of L2]{Extract + raw layer};
+\node[lay,fit=(sw)(sg)(sel)(q)(j)] (L3) {}; \node[lab,above=0pt of L3]{Staging, rules, tests};
+\node[lay,fit=(wh)] (L4) {}; \node[lab,above=0pt of L4]{Warehouse};
+\node[lay,fit=(dash)] (L5) {}; \node[lab,above=0pt of L5]{Serve};
+\end{scope}
+\node[below=12mm of wh,align=center,font=\tiny\sffamily,text=deepteal] {one command: \texttt{python run\_pipeline.py}\\ every run appends a row to data/ops/run\_log.csv};
+\end{tikzpicture}
+\end{document}

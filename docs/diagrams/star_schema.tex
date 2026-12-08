@@ -1,0 +1,28 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usetikzlibrary{positioning,arrows.meta}
+\definecolor{deepteal}{HTML}{0B5563}\definecolor{sun}{HTML}{E8A317}\definecolor{mist}{HTML}{EAF2F4}\definecolor{sunlight}{HTML}{FDF3DC}
+\newcommand{\tbl}[4]{\node[draw=#4,fill=white,rounded corners=2pt,inner sep=0pt,line width=.6pt] (#1) {%
+  \begin{tabular}{@{\hspace{5pt}}l@{\hspace{5pt}}}\rowcolor{#4}\textcolor{white}{\textbf{#2}}\\[1pt] #3\end{tabular}};}
+\usepackage{colortbl}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily\scriptsize]
+\tbl{fact}{fact\_solar\_day}{%
+\textbf{city\_key} (PK, FK)\\ \textbf{date\_key} (PK, FK)\\ radiation\_mj\_m2\\ irradiation\_kwh\_m2\\ peak\_sun\_hours\\
+est\_output\_kwh\\ sunshine\_s, daylight\_s\\ tmax\_c, precip\_mm\\[2pt] \textit{grain: one city on one day}}{deepteal}
+\node[left=16mm of fact.north west,anchor=north east] (c) {};
+\begin{scope}[shift={(-5.3,0.3)}]
+\tbl{city}{dim\_city}{\textbf{city\_key} (PK) = GeoNames id\\ name, asciiname\\ feature\_code, admin1\_code\\ population, population\_rank\\
+latitude, longitude\\ geonames\_modified\\ grid\_latitude, grid\_longitude\\ grid\_elevation\_m}{sun}
+\end{scope}
+\begin{scope}[shift={(5.0,0.3)}]
+\tbl{date}{dim\_date}{\textbf{date\_key} (PK) = yyyymmdd\\ date, year, quarter\\ month, month\_name, day\\ day\_of\_year, season\\ is\_complete\_year\\ is\_complete\_month}{sun}
+\end{scope}
+\draw[-{Stealth},deepteal,line width=.6pt] (fact.west)--node[above]{n : 1}(city.east);
+\draw[-{Stealth},deepteal,line width=.6pt] (fact.east)--node[above]{n : 1}(date.west);
+\node[below=5mm of fact,draw=deepteal!50,dashed,rounded corners=2pt,align=left,text width=80mm,inner sep=4pt] {%
+\textbf{Not stored:} the household demand and anything that depends on it (shortfall flag, deficit,
+surplus). The dashboard computes them from the value the user picks.\\
+\textbf{Also in the warehouse:} model\_assumptions, quarantine, staging.*, audit.* (selection, checks, grid pairs, reconciliation).};
+\end{tikzpicture}
+\end{document}

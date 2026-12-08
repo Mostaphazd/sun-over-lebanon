@@ -1,0 +1,19 @@
+source,step,rows
+geonames (grain: place),records in LB.txt,24746
+geonames (grain: place),rows without a valid id (dropped),0
+geonames (grain: place),"duplicate ids (dropped, first kept)",0
+geonames (grain: place),rows staged,24746
+geonames (grain: place),not feature class P (out of scope),21023
+geonames (grain: place),feature class P,3723
+geonames (grain: place),  P: no population recorded,3280
+geonames (grain: place),  P: feature code PPLX (section of a city),402
+geonames (grain: place),"  P: eligible, ranked below 20",21
+geonames (grain: place),  P: selected,20
+openmeteo (grain: city-day),city-days in responses,50520
+openmeteo (grain: city-day),"duplicate city-days (dropped, first kept)",0
+openmeteo (grain: city-day),city-days staged,50520
+openmeteo (grain: city-day),"quarantined (invalid, with reasons)",0
+openmeteo (grain: city-day),rows before join,50520
+openmeteo (grain: city-day),rows after join,50520
+openmeteo (grain: city-day),unmatched in join,0
+openmeteo (grain: city-day),loaded into fact_solar_day,50520

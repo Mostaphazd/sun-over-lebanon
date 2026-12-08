@@ -1,0 +1,241 @@
+city,month,mean_output_kwh
+Aarsal,1,11.6696
+Aarsal,2,15.0455
+Aarsal,3,19.5736
+Aarsal,4,24.9834
+Aarsal,5,29.1243
+Aarsal,6,31.8770
+Aarsal,7,31.2152
+Aarsal,8,28.4835
+Aarsal,9,24.1494
+Aarsal,10,18.1842
+Aarsal,11,12.9722
+Aarsal,12,10.9113
+Aley,1,10.0382
+Aley,2,13.1795
+Aley,3,17.2320
+Aley,4,22.9325
+Aley,5,27.5786
+Aley,6,30.5303
+Aley,7,30.1172
+Aley,8,27.0566
+Aley,9,22.7806
+Aley,10,17.2140
+Aley,11,12.2098
+Aley,12,9.9646
+Baalbek,1,11.1765
+Baalbek,2,14.9657
+Baalbek,3,19.1934
+Baalbek,4,24.9391
+Baalbek,5,29.6471
+Baalbek,6,32.6142
+Baalbek,7,32.0249
+Baalbek,8,29.1517
+Baalbek,9,24.6366
+Baalbek,10,18.6411
+Baalbek,11,13.1342
+Baalbek,12,11.0024
+Batroun,1,9.9080
+Batroun,2,12.9164
+Batroun,3,17.1103
+Batroun,4,22.4960
+Batroun,5,26.8340
+Batroun,6,29.4454
+Batroun,7,28.8697
+Batroun,8,25.6333
+Batroun,9,21.6908
+Batroun,10,16.2263
+Batroun,11,11.6494
+Batroun,12,9.4569
+Beirut,1,10.1013
+Beirut,2,13.2906
+Beirut,3,17.5220
+Beirut,4,22.8617
+Beirut,5,27.2334
+Beirut,6,29.8916
+Beirut,7,29.3285
+Beirut,8,26.3152
+Beirut,9,22.3270
+Beirut,10,16.9196
+Beirut,11,12.1203
+Beirut,12,9.8351
+Bsharri,1,10.1606
+Bsharri,2,13.8937
+Bsharri,3,17.8544
+Bsharri,4,23.3914
+Bsharri,5,28.1975
+Bsharri,6,31.1892
+Bsharri,7,30.6739
+Bsharri,8,27.3668
+Bsharri,9,23.1097
+Bsharri,10,17.3729
+Bsharri,11,11.8704
+Bsharri,12,9.7870
+Byblos,1,9.8141
+Byblos,2,12.8975
+Byblos,3,17.0762
+Byblos,4,22.5560
+Byblos,5,27.1570
+Byblos,6,29.7628
+Byblos,7,29.1870
+Byblos,8,25.8597
+Byblos,9,21.9723
+Byblos,10,16.6832
+Byblos,11,11.8499
+Byblos,12,9.5894
+Chmistar,1,10.8234
+Chmistar,2,14.3849
+Chmistar,3,18.4503
+Chmistar,4,24.3308
+Chmistar,5,29.2430
+Chmistar,6,32.4171
+Chmistar,7,31.9769
+Chmistar,8,29.0170
+Chmistar,9,24.4304
+Chmistar,10,18.4859
+Chmistar,11,12.9660
+Chmistar,12,10.7684
+El Hermel,1,10.9896
+El Hermel,2,14.2718
+El Hermel,3,18.6061
+El Hermel,4,23.7082
+El Hermel,5,27.9916
+El Hermel,6,30.5825
+El Hermel,7,30.3038
+El Hermel,8,27.4225
+El Hermel,9,23.0706
+El Hermel,10,17.3286
+El Hermel,11,12.3505
+El Hermel,12,10.3805
+En Naqoura,1,10.6954
+En Naqoura,2,13.9403
+En Naqoura,3,18.3551
+En Naqoura,4,23.4440
+En Naqoura,5,27.5359
+En Naqoura,6,29.8370
+En Naqoura,7,29.1916
+En Naqoura,8,26.4145
+En Naqoura,9,22.5768
+En Naqoura,10,17.2429
+En Naqoura,11,12.5834
+En Naqoura,12,10.3617
+Ghazieh,1,10.2781
+Ghazieh,2,13.4306
+Ghazieh,3,17.6225
+Ghazieh,4,22.9707
+Ghazieh,5,27.3317
+Ghazieh,6,29.9406
+Ghazieh,7,29.3303
+Ghazieh,8,26.3930
+Ghazieh,9,22.4102
+Ghazieh,10,17.1169
+Ghazieh,11,12.3489
+Ghazieh,12,10.0795
+Habbouch,1,10.2865
+Habbouch,2,13.2719
+Habbouch,3,17.3566
+Habbouch,4,22.8488
+Habbouch,5,27.3066
+Habbouch,6,30.1571
+Habbouch,7,29.6665
+Habbouch,8,26.7078
+Habbouch,9,22.5967
+Habbouch,10,17.2161
+Habbouch,11,12.3985
+Habbouch,12,10.1833
+Jounieh,1,9.8069
+Jounieh,2,12.8580
+Jounieh,3,16.9705
+Jounieh,4,22.3840
+Jounieh,5,26.9169
+Jounieh,6,29.5498
+Jounieh,7,28.9872
+Jounieh,8,25.7192
+Jounieh,9,21.8521
+Jounieh,10,16.5870
+Jounieh,11,11.8661
+Jounieh,12,9.5960
+Nabatiye et Tahta,1,10.4332
+Nabatiye et Tahta,2,13.4670
+Nabatiye et Tahta,3,17.6109
+Nabatiye et Tahta,4,23.0053
+Nabatiye et Tahta,5,27.3709
+Nabatiye et Tahta,6,30.1467
+Nabatiye et Tahta,7,29.6647
+Nabatiye et Tahta,8,26.7518
+Nabatiye et Tahta,9,22.6273
+Nabatiye et Tahta,10,17.2448
+Nabatiye et Tahta,11,12.4663
+Nabatiye et Tahta,12,10.2712
+Qana,1,10.6571
+Qana,2,13.8795
+Qana,3,18.1850
+Qana,4,23.4620
+Qana,5,27.6253
+Qana,6,30.1095
+Qana,7,29.5810
+Qana,8,26.7812
+Qana,9,22.6443
+Qana,10,17.2096
+Qana,11,12.5033
+Qana,12,10.3234
+Sarafand,1,10.4204
+Sarafand,2,13.5902
+Sarafand,3,17.8742
+Sarafand,4,23.0985
+Sarafand,5,27.3543
+Sarafand,6,29.8880
+Sarafand,7,29.2800
+Sarafand,8,26.4186
+Sarafand,9,22.4237
+Sarafand,10,17.1229
+Sarafand,11,12.3989
+Sarafand,12,10.1302
+Sidon,1,10.2781
+Sidon,2,13.4306
+Sidon,3,17.6225
+Sidon,4,22.9707
+Sidon,5,27.3317
+Sidon,6,29.9406
+Sidon,7,29.3303
+Sidon,8,26.3930
+Sidon,9,22.4102
+Sidon,10,17.1169
+Sidon,11,12.3489
+Sidon,12,10.0795
+Tripoli,1,10.0796
+Tripoli,2,13.4729
+Tripoli,3,17.6015
+Tripoli,4,23.0079
+Tripoli,5,27.4882
+Tripoli,6,30.0708
+Tripoli,7,29.5267
+Tripoli,8,26.3676
+Tripoli,9,22.3043
+Tripoli,10,16.7005
+Tripoli,11,11.7913
+Tripoli,12,9.7405
+Tyre,1,10.6571
+Tyre,2,13.8795
+Tyre,3,18.1850
+Tyre,4,23.4620
+Tyre,5,27.6253
+Tyre,6,30.1095
+Tyre,7,29.5810
+Tyre,8,26.7812
+Tyre,9,22.6443
+Tyre,10,17.2096
+Tyre,11,12.5033
+Tyre,12,10.3234
+Zahle,1,10.4943
+Zahle,2,13.7783
+Zahle,3,17.8369
+Zahle,4,23.7964
+Zahle,5,28.6548
+Zahle,6,31.8519
+Zahle,7,31.5576
+Zahle,8,28.4932
+Zahle,9,23.9172
+Zahle,10,18.0438
+Zahle,11,12.7583
+Zahle,12,10.5286

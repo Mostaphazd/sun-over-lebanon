@@ -1,0 +1,57 @@
+[
+  {
+    "case": "all cities, all years",
+    "demand": 15.0,
+    "dashboard_shortfall_days": 15947,
+    "sql_shortfall_days": 15947,
+    "dashboard_valid_days": 50520,
+    "sql_valid_days": 50520,
+    "dashboard_mean": 20.42267,
+    "sql_mean": 20.42267,
+    "match": true
+  },
+  {
+    "case": "all cities, all years",
+    "demand": 20.0,
+    "dashboard_shortfall_days": 24098,
+    "sql_shortfall_days": 24098,
+    "dashboard_valid_days": 50520,
+    "sql_valid_days": 50520,
+    "dashboard_mean": 20.42267,
+    "sql_mean": 20.42267,
+    "match": true
+  },
+  {
+    "case": "all cities, all years",
+    "demand": 10.0,
+    "dashboard_shortfall_days": 4673,
+    "sql_shortfall_days": 4673,
+    "dashboard_valid_days": 50520,
+    "sql_valid_days": 50520,
+    "dashboard_mean": 20.42267,
+    "sql_mean": 20.42267,
+    "match": true
+  },
+  {
+    "case": "5 largest, 2021-2023",
+    "demand": 15.0,
+    "dashboard_shortfall_days": 1808,
+    "sql_shortfall_days": 1808,
+    "dashboard_valid_days": 5475,
+    "sql_valid_days": 5475,
+    "dashboard_mean": 20.054344,
+    "sql_mean": 20.054344,
+    "match": true
+  },
+  {
+    "case": "one city, partial year 2026",
+    "demand": 12.5,
+    "dashboard_shortfall_days": 58,
+    "sql_shortfall_days": 58,
+    "dashboard_valid_days": 334,
+    "sql_valid_days": 334,
+    "dashboard_mean": 20.801366,
+    "sql_mean": 20.801366,
+    "match": true
+  }
+]

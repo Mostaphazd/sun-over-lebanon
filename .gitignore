@@ -1,0 +1,22 @@
+# secrets
+.env
+# data: raw snapshots, warehouse, run log (large or regenerated)
+data/
+logs/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz

@@ -1,0 +1,62 @@
+{
+  "snapshot_id": "20261208T162138Z",
+  "identical": true,
+  "run_1": {
+    "tables": {
+      "dim_city": {
+        "rows": 20,
+        "sha256": "228fb5449bcf82dfc0ebf5dd48f9bcfb58b69ee3e5bd65386579ccc851a41405"
+      },
+      "dim_date": {
+        "rows": 2526,
+        "sha256": "cf4f248883aa7f423c06f4e970fd45f40f8f2ec9fe31f2a1c63e2bcc5f77ceeb"
+      },
+      "fact_solar_day": {
+        "rows": 50520,
+        "sha256": "e6b464a874b6964504d67f58c7356563abb777da75e76601c421542f07b0dcea"
+      },
+      "model_assumptions": {
+        "rows": 12,
+        "sha256": "90014514a5fe73b858a44dc8c12c2b3a5a0c78c62345939acd5fd543426e0b69"
+      }
+    },
+    "fact_keys_unique": true,
+    "aggregates": {
+      "rows": 50520,
+      "sum_output_kwh": 1031753.302083,
+      "mean_output_kwh": 20.422670271,
+      "first_date_key": 20200101,
+      "last_date_key": 20261130,
+      "cities": 20
+    }
+  },
+  "run_2": {
+    "tables": {
+      "dim_city": {
+        "rows": 20,
+        "sha256": "228fb5449bcf82dfc0ebf5dd48f9bcfb58b69ee3e5bd65386579ccc851a41405"
+      },
+      "dim_date": {
+        "rows": 2526,
+        "sha256": "cf4f248883aa7f423c06f4e970fd45f40f8f2ec9fe31f2a1c63e2bcc5f77ceeb"
+      },
+      "fact_solar_day": {
+        "rows": 50520,
+        "sha256": "e6b464a874b6964504d67f58c7356563abb777da75e76601c421542f07b0dcea"
+      },
+      "model_assumptions": {
+        "rows": 12,
+        "sha256": "90014514a5fe73b858a44dc8c12c2b3a5a0c78c62345939acd5fd543426e0b69"
+      }
+    },
+    "fact_keys_unique": true,
+    "aggregates": {
+      "rows": 50520,
+      "sum_output_kwh": 1031753.302083,
+      "mean_output_kwh": 20.422670271,
+      "first_date_key": 20200101,
+      "last_date_key": 20261130,
+      "cities": 20
+    }
+  }
+}

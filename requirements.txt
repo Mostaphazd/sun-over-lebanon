@@ -1,0 +1,8 @@
+# Tested with Python 3.13 (cloud workspace) - see README for the Windows check.
+requests==2.34.2
+python-dotenv==1.2.3
+pandas==2.2.3
+duckdb==2.0.1
+dash==4.5.2
+plotly==7.2.0
+pytest==9.1.1

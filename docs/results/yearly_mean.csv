@@ -1,0 +1,8 @@
+year,is_complete_year,mean_output_kwh,city_days
+2020,True,19.8653,7320
+2021,True,20.5458,7300
+2022,True,20.3334,7300
+2023,True,20.1800,7300
+2024,True,20.2010,7320
+2025,True,20.6415,7300
+2026,False,21.2652,6680

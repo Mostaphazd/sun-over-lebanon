@@ -1,0 +1,252 @@
+{
+  "snapshot_id": "20261208T162138Z",
+  "geonames": {
+    "rows_in_file": 24746,
+    "rows_without_valid_id": 0,
+    "duplicate_ids_removed": 0,
+    "population_zero_to_missing": 24692,
+    "rows_staged": 24746,
+    "feature_class_P": 3723,
+    "feature_class_P_with_population": 42,
+    "feature_class_P_excluding_PPLX": 3321,
+    "feature_class_P_excluding_PPLX_with_population": 41,
+    "PPLX_with_population": [
+      "Ra's Bayrut"
+    ],
+    "P_feature_codes": {
+      "PPL": 3264,
+      "PPLX": 402,
+      "PPLL": 20,
+      "PPLA2": 18,
+      "PPLA": 7,
+      "PPLQ": 7,
+      "PPLH": 2,
+      "PPLC": 1,
+      "PPLW": 1,
+      "PPLCH": 1
+    },
+    "population_modification_years": {
+      "2008": 1,
+      "2009": 2,
+      "2020": 4,
+      "2024": 10,
+      "2026": 25
+    }
+  },
+  "openmeteo": {
+    "rows_in_responses": 50520,
+    "duplicate_city_days_removed": 0,
+    "rows_staged": 50520,
+    "cities": 20,
+    "first_date": "2020-01-01",
+    "last_date": "2026-11-30",
+    "duplicate_city_days": 0,
+    "missing_by_measure": {
+      "radiation_mj_m2": 0,
+      "sunshine_s": 0,
+      "daylight_s": 0,
+      "tmax_c": 0,
+      "precip_mm": 0
+    }
+  },
+  "row_warnings": {
+    "very low radiation (< 2.0 MJ/m2)": 36,
+    "optional measure missing": 0
+  },
+  "join": {
+    "rows_before_join": 50520,
+    "rows_after_join": 50520,
+    "unmatched_rows": 0
+  },
+  "extraction": [
+    {
+      "source": "geonames",
+      "raw_path": "geonames/LB.zip",
+      "retrieved_at_utc": "2026-12-08T16:21:38+00:00",
+      "attempts": 1,
+      "bytes": 1141503,
+      "sha256": "1c0d6c6bc6f84fc4049ab5f3b93fe760d7aae2a4d5fb47cd287fb4cc50ab2045",
+      "record_count": 24746
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_276781.json",
+      "retrieved_at_utc": "2026-12-08T16:21:44+00:00",
+      "attempts": 1,
+      "bytes": 118987,
+      "sha256": "65d66f3b5514c885146ed9c8a8b667bafee1a426815338a54dab704845725229",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_266826.json",
+      "retrieved_at_utc": "2026-12-08T16:21:58+00:00",
+      "attempts": 1,
+      "bytes": 118970,
+      "sha256": "b18f73d07b57aad3c25f1b10da41635215b8de5b3fb1dfa0553f4786e3251aa6",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_268064.json",
+      "retrieved_at_utc": "2026-12-08T16:22:14+00:00",
+      "attempts": 1,
+      "bytes": 119019,
+      "sha256": "c7ba1ef3e89d65e23c11529dd86b3bc8268ca7cdf822f838f63db753f6cbacd3",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_267008.json",
+      "retrieved_at_utc": "2026-12-08T16:22:28+00:00",
+      "attempts": 1,
+      "bytes": 119031,
+      "sha256": "b84318569b88c73b08442b78afb4761739c2501cb35d550e06d9fce7f73b35ab",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_280425.json",
+      "retrieved_at_utc": "2026-12-08T16:22:40+00:00",
+      "attempts": 1,
+      "bytes": 118726,
+      "sha256": "8639ef41d296a740939536b8634c8a9e0905ba3ce96cf1453af4b222766c80ac",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_278913.json",
+      "retrieved_at_utc": "2026-12-08T16:22:53+00:00",
+      "attempts": 1,
+      "bytes": 118981,
+      "sha256": "673db02173ad7c0ef70c24b4a93fa13a223b09cd19c84aba20ecbaa530335003",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_274874.json",
+      "retrieved_at_utc": "2026-12-08T16:23:06+00:00",
+      "attempts": 1,
+      "bytes": 118930,
+      "sha256": "be7998f118a967db333477728ee3dec364a25e18730791f62cd77cd983550590",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_273140.json",
+      "retrieved_at_utc": "2026-12-08T16:23:19+00:00",
+      "attempts": 1,
+      "bytes": 118982,
+      "sha256": "3c1acfb2c618aba297fa016be12ea797e5b06006075f794d869ce59c431a9aa8",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_266045.json",
+      "retrieved_at_utc": "2026-12-08T16:23:32+00:00",
+      "attempts": 1,
+      "bytes": 118714,
+      "sha256": "a96f8323110f144cc4672dd787ad1b1ccb742ae692a5cfd339b187b2e7f79908",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_273675.json",
+      "retrieved_at_utc": "2026-12-08T16:23:45+00:00",
+      "attempts": 1,
+      "bytes": 118659,
+      "sha256": "9d75d03afcd1e5ba8983688ae6d38a9d97b5db17f5c1884859c0256347f549cc",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_280155.json",
+      "retrieved_at_utc": "2026-12-08T16:23:57+00:00",
+      "attempts": 1,
+      "bytes": 119019,
+      "sha256": "8ba34fc180ae3160044874795a6dc95ad56ac7cfb1596daef2d2194761ed867c",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_277130.json",
+      "retrieved_at_utc": "2026-12-08T16:24:10+00:00",
+      "attempts": 1,
+      "bytes": 118785,
+      "sha256": "9bc0663320cec31ae323736d7816f0972bb596e1a4f7e65df7a28f239b4aadfd",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_267305.json",
+      "retrieved_at_utc": "2026-12-08T16:24:24+00:00",
+      "attempts": 1,
+      "bytes": 118684,
+      "sha256": "46b496fde835db34e11242173d6ad69121d0490820630440df3c4ce00a6679a6",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_278832.json",
+      "retrieved_at_utc": "2026-12-08T16:24:36+00:00",
+      "attempts": 1,
+      "bytes": 119052,
+      "sha256": "f1d485304e00a9c2b6d481789033220ac23704656dfc0e7ecf8e3f1bad7084ba",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_279997.json",
+      "retrieved_at_utc": "2026-12-08T16:24:49+00:00",
+      "attempts": 1,
+      "bytes": 118917,
+      "sha256": "f6b5ff6580e27c1b2ad6e1635a9c973c632181f7f26604818bb12549363f7011",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_273203.json",
+      "retrieved_at_utc": "2026-12-08T16:25:02+00:00",
+      "attempts": 1,
+      "bytes": 118965,
+      "sha256": "9034e73ce1e0796a2fa0e2131f5e54e9077deea031dfecad41249f0bc05f9670",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_276359.json",
+      "retrieved_at_utc": "2026-12-08T16:25:16+00:00",
+      "attempts": 1,
+      "bytes": 118334,
+      "sha256": "b4d7ce8896fd5727dcf884b616f1e1b6c6d28b5b125d3ef3c2e9aa553e4709eb",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_278040.json",
+      "retrieved_at_utc": "2026-12-08T16:25:29+00:00",
+      "attempts": 1,
+      "bytes": 119055,
+      "sha256": "ad555acafdc65360b853212c1b477d8385a07e74996417514fe8138a45deecf1",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_280328.json",
+      "retrieved_at_utc": "2026-12-08T16:25:42+00:00",
+      "attempts": 1,
+      "bytes": 118962,
+      "sha256": "70b41f20519ddbba011921ecef1efdb9287723ab6bda7d05669662c6e1648805",
+      "record_count": 2526
+    },
+    {
+      "source": "openmeteo",
+      "raw_path": "openmeteo/city_269355.json",
+      "retrieved_at_utc": "2026-12-08T16:25:54+00:00",
+      "attempts": 1,
+      "bytes": 119019,
+      "sha256": "c1ef02863246a7b7b6825e41c846d7a11b4d7182371899c31e11537f7dd29bb3",
+      "record_count": 2526
+    }
+  ]
+}

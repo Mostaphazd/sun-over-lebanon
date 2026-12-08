@@ -1,0 +1,78 @@
+# Scheduling bonus: run the whole pipeline every day on GitHub Actions.
+#
+# Runners are thrown away after each job, so the run-log table
+# (data/ops/run_log.csv) is kept on its own branch, "run-log": each run first
+# restores it from that branch, the pipeline appends one row, and the job
+# pushes the file back. The history therefore survives every run.
+#
+# The scheduled run uses a rolling end date (a week behind today, because new
+# days reach Open-Meteo about five days late). The report uses the frozen
+# interval in src/config.py instead.
+name: daily-pipeline
+
+on:
+  schedule:
+    - cron: "17 3 * * *"        # every day at 03:17 UTC (05:17 in Beirut)
+  workflow_dispatch: {}          # also runnable by hand from the Actions tab
+
+permissions:
+  contents: write                # needed to push the run log to the run-log branch
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+      SOL_END_DATE: rolling
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Restore the run log from the run-log branch
+        run: |
+          mkdir -p data/ops
+          if git fetch origin run-log --depth=1 2>/dev/null; then
+            git show FETCH_HEAD:run_log.csv > data/ops/run_log.csv || rm -f data/ops/run_log.csv
+          fi
+          echo "previous runs: $(($(wc -l < data/ops/run_log.csv 2>/dev/null || echo 1) - 1))"
+
+      - name: Unit tests
+        run: python -m pytest -q
+
+      - name: Run the pipeline (extract + build)
+        run: python run_pipeline.py
+
+      - name: Save the run log to the run-log branch
+        if: always()               # failed runs are logged too
+        run: |
+          git config user.name "pipeline-bot"
+          git config user.email "pipeline-bot@users.noreply.github.com"
+          # a separate worktree, so the main checkout (with this run's outputs) is not touched
+          if git fetch origin run-log:run-log --depth=1 2>/dev/null; then
+            git worktree add /tmp/runlog run-log
+          else
+            git worktree add --orphan -b run-log /tmp/runlog
+          fi
+          cp data/ops/run_log.csv /tmp/runlog/run_log.csv
+          cd /tmp/runlog
+          git add run_log.csv
+          git commit -m "run log: workflow run ${{ github.run_id }}"
+          git push origin run-log
+
+      - name: Keep the warehouse and results for 7 days
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: warehouse-${{ github.run_id }}
+          path: |
+            data/warehouse/solar.duckdb
+            docs/results/
+          retention-days: 7
