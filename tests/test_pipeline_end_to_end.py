@@ -9,6 +9,7 @@ import run_pipeline
 from src import config
 from src.extract.snapshot import Snapshot
 from src.load.warehouse import fingerprint
+from src.pipeline import build_dim_date
 from tests.fakes import fake_get_factory
 
 
@@ -24,7 +25,8 @@ def test_replay_twice_gives_identical_tables(built):
     assert run_pipeline.main(["--replay", "latest"]) == 0
     second = fingerprint(config.WAREHOUSE_PATH)
     assert first == second                                   # same rows AND same content
-    assert first["fact_solar_day"]["rows"] == 20 * 2526
+    days = len(build_dim_date())                             # follows the configured interval
+    assert first["fact_solar_day"]["rows"] == 20 * days
     runs = config.RUN_LOG_PATH.read_text().strip().splitlines()
     assert len(runs) == 3 and all(",success," in r for r in runs[1:])
 

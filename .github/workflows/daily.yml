@@ -24,7 +24,6 @@ jobs:
     timeout-minutes: 30
     env:
       CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
-      SOL_END_DATE: rolling
     steps:
       - uses: actions/checkout@v4
 
@@ -48,11 +47,17 @@ jobs:
         run: python -m pytest -q
 
       - name: Run the pipeline (extract + build)
+        env:
+          SOL_END_DATE: rolling      # only the scheduled pipeline uses a rolling end date
         run: python run_pipeline.py
 
       - name: Save the run log to the run-log branch
         if: always()               # failed runs are logged too
         run: |
+          if [ ! -f data/ops/run_log.csv ]; then
+            echo "No run log was written (the pipeline did not start), nothing to save."
+            exit 0
+          fi
           git config user.name "pipeline-bot"
           git config user.email "pipeline-bot@users.noreply.github.com"
           # a separate worktree, so the main checkout (with this run's outputs) is not touched
