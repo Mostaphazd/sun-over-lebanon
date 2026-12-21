@@ -12,3 +12,4 @@ run_id,mode,snapshot_id,started_at_utc,ended_at_utc,duration_s,status,weather_ro
 20261218T094015Z-7c3f9c,extract+build,20261218T094015Z,2026-12-18T09:40:15+00:00,2026-12-18T09:48:18+00:00,483.6,success,50740,50740,0,grid_identical_series; very low radiation (< 2.0 MJ/m2): 36,
 20261219T091715Z-9e0361,extract+build,20261219T091715Z,2026-12-19T09:17:15+00:00,2026-12-19T09:22:43+00:00,328.7,success,50760,50760,0,grid_identical_series; very low radiation (< 2.0 MJ/m2): 36,
 20261220T092631Z-1128c3,extract+build,20261220T092632Z,2026-12-20T09:26:31+00:00,2026-12-20T09:31:56+00:00,325.1,success,50780,50780,0,grid_identical_series; very low radiation (< 2.0 MJ/m2): 36,
+20261221T104038Z-7659a7,extract+build,,2026-12-21T10:40:38+00:00,2026-12-21T10:54:23+00:00,824.7,failed,,,,,"ExtractionError: 4 cities failed: [279997, 273203, 276359, 278040]. Run again with --resume 20261221T104038Z"
