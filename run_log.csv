@@ -24,3 +24,4 @@ run_id,mode,snapshot_id,started_at_utc,ended_at_utc,duration_s,status,weather_ro
 20261230T104832Z-0b9c9a,extract+build,20261230T104832Z,2026-12-30T10:48:32+00:00,2026-12-30T10:52:38+00:00,246.1,success,50980,50980,0,grid_identical_series; very low radiation (< 2.0 MJ/m2): 36,
 20261231T110016Z-4d4a73,extract+build,20261231T110016Z,2026-12-31T11:00:16+00:00,2026-12-31T11:05:11+00:00,294.4,success,51000,51000,0,grid_identical_series; very low radiation (< 2.0 MJ/m2): 36,
 20270101T110955Z-db6a88,extract+build,20270101T110956Z,2027-01-01T11:09:55+00:00,2027-01-01T11:14:06+00:00,250.9,success,51020,51020,0,grid_identical_series; very low radiation (< 2.0 MJ/m2): 36,
+20270102T102753Z-c25ddf,extract+build,20270102T102753Z,2027-01-02T10:27:53+00:00,2027-01-02T10:32:25+00:00,272.0,success,51040,51040,0,grid_identical_series; very low radiation (< 2.0 MJ/m2): 36,
